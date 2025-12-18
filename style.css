@@ -1,0 +1,24 @@
+/* Custom CSS untuk memperhalus UI */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap');
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    scroll-behavior: smooth;
+}
+
+#drop-area.active {
+    border-color: #059669; /* emerald-600 */
+    background-color: #ecfdf5; /* emerald-50 */
+}
+
+/* Animasi masuk untuk hasil AI */
+.animate-bounce-in {
+    animation: bounceIn 0.8s ease-out;
+}
+
+@keyframes bounceIn {
+    0% { opacity: 0; transform: scale(0.3); }
+    50% { opacity: 1; transform: scale(1.05); }
+    70% { transform: scale(0.9); }
+    100% { transform: scale(1); }
+}
